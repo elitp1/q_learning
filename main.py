@@ -2,6 +2,7 @@ from enum import IntEnum
 from random import random
 
 import numpy as np
+
 import pandas as pd
 
 
@@ -137,3 +138,4 @@ maze = create_maze()
 q_table, results_table = train_maze(maze)
 print(results_table)
 print_q_table(q_table)
+
