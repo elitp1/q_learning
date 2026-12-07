@@ -2,7 +2,6 @@ from enum import IntEnum
 from random import random
 
 import numpy as np
-
 import pandas as pd
 
 
